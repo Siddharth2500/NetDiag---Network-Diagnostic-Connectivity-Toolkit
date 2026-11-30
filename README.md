@@ -42,7 +42,7 @@ Key Features:
 3. **Prometheus metrics** track request counts & durations  
 4. Can run in **Docker**, **Kubernetes**, or **local environment**  
 
----
+-----
 
 ## 📦 Repository Structure
 
